@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+build/
+.gradle/
+.idea/
+.dart_tool/
+node_modules/
+*.pyc
